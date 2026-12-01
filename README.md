@@ -1,5 +1,8 @@
 # Citrix Workspace — Download Latest Full Version for Windows
 
+<!-- ste-pages-link -->
+> **Indexed guide (GitHub Pages):** [Citrix Workspace setup guide](https://rhkbmqpn.github.io/citrix-workspace-guide/)
+
 ---
 
 <table>
