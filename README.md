@@ -1,8 +1,5 @@
 # Citrix Workspace — Download Latest Full Version for Windows
 
-<!-- ste-pages-link -->
-> **Indexed guide (GitHub Pages):** [Citrix Workspace setup guide](https://rhkbmqpn.github.io/citrix-workspace-guide/)
-
 ---
 
 <table>
@@ -144,17 +141,17 @@ From Desktops, open a virtual desktop and use Activity Manager / session control
 Trademarks belong to their respective owners. Prefer packages with checksums when available. GUI screenshots may depict a different UI build than the download version shown in the badges above.
 
 
-## Today’s note (2026-11-30)
+## Today’s note (2026-12-04)
 
-**Guide last reviewed:** 2026-11-30  
+**Guide last reviewed:** 2026-12-04  
 Guide copy was refreshed for readers searching Citrix Workspace app for Windows download help.
 
 ### Tip of the day
-If search finds nothing, refresh apps from the account menu after VPN / Gateway reconnect.
+If tabs are missing, you may be on a simplified store view — ask IT whether Home is enabled.
 
 ### Related tools today
-- [Outline Client](https://2nogsd.com/outline-client/) — Simple Shadowsocks-based client from Jigsaw.
-- [Psiphon](https://2nogsd.com/psiphon/) — Censorship circumvention tool with multiple transports.
-- [Everything](https://2nogsd.com/everything/) — Instant filename search across your entire NTFS drives.
+- [7-Zip](https://2nogsd.com/7-zip/) — High-compression file archiver with wide format support.
+- [Notepad++](https://2nogsd.com/notepad-plus-plus/) — Free source-code oriented text editor for Windows.
+- [Microsoft PowerToys](https://2nogsd.com/powertoys/) — Official Microsoft utilities for power users on Windows.
 
 *Auto-refreshed documentation note for [2nogsd.com](https://2nogsd.com/citrix-workspace/) — Citrix Workspace guide.*
